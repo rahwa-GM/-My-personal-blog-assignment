@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Blog List</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+
+    <style>
+      .nav-link {
+        color: white;
+      }
+
+      .col-12 {
+        color: white;
+        text-align: center;
+        /* margin-top: 15px; */
+      }
+      .flex-container {
+        display: flex;
+        justify-content: space-between;
+      }
+      p {
+        color: black;
+        text-align: justify;
+      }
+    </style>
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg bg-dark">
+      <div class="container-fluid">
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav">
+            <li class="nav-item">
+              <a class="nav-link" aria-current="page" href="index.html">Home</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="about.html">About</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="blog-list.html">Blog</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="gallery.html">Gallery</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="contact.html">Contact</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <div class="container my-3">
+      <div class="row">
+        <div class="col-8">
+          <div class="post-full">
+            <h1 class="card-title">Asking for Advice</h1>
+            <p><em>Posted on Sep 14, 2025</em></p>
+            <img
+              src="images/advice.jpg"
+              class="card-img-top"
+              alt="An image of a girl thinking"
+            />
+
+            <p>
+              Sometimes, life puts us in situations that are difficult to
+              navigate. Recently, I faced one of those moments at school. There
+              is a teacher who seems to give opportunities, tips, and important
+              information to only a particular group of students, rather than
+              sharing it with the entire class.
+            </p>
+            <p>
+              At first, I tried talking to him directly—and even with the
+              class—once, twice, and three times, explaining how it felt like
+              favoritism. Each time, his response was the same: he said he felt
+              more comfortable with this group (I don’t exactly know what that
+              means), and when we asked further, he explained that he is the
+              final decision-maker and can act as he chooses. Clearly, talking
+              to him didn’t change anything.
+            </p>
+            <p>
+              Now, I’m faced with a dilemma. I could go to his supervisors and
+              explain the situation, but I’m hesitant. This teacher is a family
+              man, with a wife and kids. What if reporting this leads to him
+              losing his job? I don’t want to hurt him personally, but at the
+              same time, I feel strongly that every student should have equal
+              access to opportunities.
+            </p>
+            <p>
+              I’m sharing this because I don’t have a clear answer. Sometimes,
+              the right choice isn’t obvious. I want to do what’s fair, but I
+              also want to be compassionate. Have you ever faced a situation
+              like this? How would you handle it?
+            </p>
+          </div>
+        </div>
+
+        <!-- Sidebar: search, categories, latest comments -->
+        <div class="col-4">
+          <div class="sticky-top" style="top: 20px">
+            <!-- Search bar -->
+            <div class="mb-4">
+              <div class="input-group">
+                <input
+                  type="text"
+                  class="form-control"
+                  placeholder="Search blog posts..."
+                  id="searchInput"
+                />
+                <button type="button" class="btn btn-primary">Search</button>
+              </div>
+            </div>
+
+            <ul class="list-group my-5">
+              <h5>Categories</h5>
+                <li class="list-group-item"><a href="Tigray.html">The Day That Changed My Life</a></li>
+                <li class="list-group-item"><a href="mySis.html">The People I Admire the Most – Part 1: Mimi</a></li>
+                <li class="list-group-item"><a href="advice.html">Asking for Advice</a></li>
+                <li class="list-group-item"><a href="lesson.html">Lesson Learned from the Book I’m Currently Reading</a></li>
+            </ul>
+
+            <ul class="list-group my-5">
+              <h5>Latest Comments</h5>
+              <li class="list-group-item">
+                "It’s heartbreaking to read this. Sending you support and care
+                🤗" – Sam
+              </li>
+              <li class="list-group-item">
+                "What you wrote about your sister is so inspiring." – Moses
+              </li>
+              <li class="list-group-item">
+                "This advice really helped me." – KeKe
+              </li>
+              <li class="list-group-item">
+                "I loved your take on the book." – Yacob
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Comments Section -->
+    <div class="comments mt-5 p-3">
+      <h3 class="mb-4">Comments</h3>
+
+      <!-- Comment Form -->
+      <div class="card p-3">
+        <h4 class="mb-3">Leave a Comment</h4>
+        <form>
+          <div class="mb-3">
+            <input
+              type="text"
+              class="form-control"
+              placeholder="Your Name"
+              required
+            />
+          </div>
+          <div class="mb-3">
+            <input
+              type="email"
+              class="form-control"
+              placeholder="Your Email"
+              required
+            />
+          </div>
+          <div class="mb-3">
+            <textarea
+              class="form-control"
+              rows="4"
+              placeholder="Your Comment"
+              required
+            ></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary">Submit Comment</button>
+        </form>
+      </div>
+    </div>
+
+    <div class="container-fluid bg-dark my-5 py-3">
+      <div class="row">
+        <div class="col-12">&copy;Rahwa 2025</div>
+      </div>
+    </div>
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>

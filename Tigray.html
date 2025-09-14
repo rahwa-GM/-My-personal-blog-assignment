@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Blog List</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+
+    <style>
+      .nav-link {
+        color: white;
+      }
+
+      .col-12 {
+        color: white;
+        text-align: center;
+        /* margin-top: 15px; */
+      }
+      .flex-container {
+        display: flex;
+        justify-content: space-between;
+      }
+      p {
+        color: black;
+        text-align: justify;
+    }
+    </style>
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg bg-dark">
+      <div class="container-fluid">
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav">
+            <li class="nav-item">
+              <a class="nav-link" aria-current="page" href="index.html">Home</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="about.html">About</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="blog-list.html">Blog</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="gallery.html">Gallery</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="contact.html">Contact</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <div class="container my-3">
+      <div class="row">
+            <div class="col-8">
+              <div class="post-full">
+                <h1 class="card-title">The Day That Changed My Life</h1>
+                <p><em>Posted on Sep 14, 2025</em></p>
+                <img
+                  src="images/tigray.webp"
+                  class="card-img-top"
+                  alt="Image of Stop Tigray Genocide"
+                />
+                 
+                  <p>November 4, 2020, is a date I will never forget. That was the day the Ethiopian government began a genocidal war against my people—the people of Tigray—and everything in my life shifted.</p>
+                  <p>For two long years, Tigray was completely cut off. No food or medicine was allowed in. Banks were closed, and people couldn’t access their hard-earned money. No one outside the country could send help—even a billionaire family member couldn’t transfer a single coin. The entire region was under siege, and people were dying of man-made hunger. The internet and phone lines were shut down, and I had no way of knowing if my dad, grandparents, aunts, uncles, or cousins—my whole family—were even alive.</p>
+                  <p>During that time, the government and many citizens called us “cancers,” “juntas,” “hyenas,” and worse, echoing the language of the Rwandan genocide.</p>
+                  <p>While I waited for any word about my family, I kept hearing horror stories: people bombed and shot, burned alive, girls and women gang-raped, hospitals and schools looted and destroyed. Each story sounded like something from a horror movie, but it was all real.</p>
+                  <p>Even though those inside Tigray suffered the most, Tigrayans living outside the region were not spared. We were insulted, threatened, and treated as if our very identity was a crime. The government encouraged people to report any Tigrayan they knew. Neighbors, classmates, coworkers—even people in churches—turned us in. Many were taken to camps reminiscent of those from World War II. Tigrayans with passports and visas weren’t allowed to travel. Others lost their jobs or went into hiding to avoid arrest. Shops owned by Tigrayans were burned. Hotels were seized by the government. Families were driven from their homes. Some tenants even refused to pay rent, knowing we had no legal protection.</p>
+                  <p>Those two years were the darkest and hardest of my life. I’ve witnessed so much trauma that nothing shocks me anymore. They left scars I will carry forever, and when I look back, I can hardly recognize the person I was before it all began.</p>
+                  <p>I honestly didn’t know if I would survive—and sometimes I still can’t believe that I did. But when people say that even the darkest times pass and one day you’ll be able to speak about them, I now understand exactly what they mean.</p>
+                  
+                </div>
+              </div>
+                
+      
+        
+
+        <!-- Sidebar: search, categories, latest comments -->
+        <div class="col-4">
+          <div class="sticky-top" style="top: 20px">
+            <!-- Search bar -->
+            <div class="mb-4">
+              <div class="input-group">
+                <input
+                  type="text"
+                  class="form-control"
+                  placeholder="Search blog posts..."
+                  id="searchInput"
+                />
+                <button type="button" class="btn btn-primary">Search</button>
+              </div>
+            </div>
+
+            <ul class="list-group my-5">
+              <h5>Categories</h5>
+                <li class="list-group-item"><a href="Tigray.html">The Day That Changed My Life</a></li>
+                <li class="list-group-item"><a href="mySis.html">The People I Admire the Most – Part 1: Mimi</a></li>
+                <li class="list-group-item"><a href="advice.html">Asking for Advice</a></li>
+                <li class="list-group-item"><a href="lesson.html">Lesson Learned from the Book I’m Currently Reading</a></li>
+            </ul>
+
+            <ul class="list-group my-5">
+              <h5>Latest Comments</h5>
+              <li class="list-group-item">
+                "It’s heartbreaking to read this. Sending you support and care
+                🤗" – Sam
+              </li>
+              <li class="list-group-item">
+                "What you wrote about your sister is so inspiring." – Moses
+              </li>
+              <li class="list-group-item">
+                "This advice really helped me." – KeKe
+              </li>
+              <li class="list-group-item">
+                "I loved your take on the book." – Yacob
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+
+<!-- Comments Section -->
+<div class="comments mt-5">
+  <h3 class="mb-4 p-3">Comments</h3>
+
+  <!-- Existing Comments -->
+  <div class="list-group mb-4">
+    <div class="list-group-item">
+      <strong>Sam:</strong> "It’s heartbreaking to read this. Sending you support and care 🤗" 
+    </div>
+  </div>
+
+  <!-- Comment Form -->
+  <div class="card p-3">
+    <h4 class="mb-3">Leave a Comment</h4>
+    <form>
+      <div class="mb-3">
+        <input type="text" class="form-control" placeholder="Your Name" required>
+      </div>
+      <div class="mb-3">
+        <input type="email" class="form-control" placeholder="Your Email" required>
+      </div>
+      <div class="mb-3">
+        <textarea class="form-control" rows="4" placeholder="Your Comment" required></textarea>
+      </div>
+      <button type="submit" class="btn btn-primary">Submit Comment</button>
+    </form>
+  </div>
+</div>
+
+
+    <div class="container-fluid bg-dark my-5 py-3">
+      <div class="row">
+        <div class="col-12">&copy;Rahwa 2025</div>
+      </div>
+    </div>
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>

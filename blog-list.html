@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Blog List</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+
+    <style>
+      .nav-link {
+        color: white;
+      }
+
+      .col-12 {
+        color: white;
+        text-align: center;
+        /* margin-top: 15px; */
+      }
+      .flex-container {
+        display: flex;
+        justify-content: space-between;
+      }
+    </style>
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg bg-dark">
+      <div class="container-fluid">
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav">
+            <li class="nav-item">
+              <a class="nav-link" aria-current="page" href="index.html">Home</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="about.html">About</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="blog-list.html">Blog</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="gallery.html">Gallery</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="contact.html">Contact</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <div class="container my-3">
+      <div class="row">
+        <div class="col-8">
+          <div class="row">
+            <div class="col-12">
+              <div class="card" style="width: 18rem">
+                <img
+                  src="images/tigray.webp"
+                  class="card-img-top"
+                  alt="Image of Stop Tigray Genocide"
+                />
+                <div class="card-body">
+                  <h5 class="card-title">The Day That Changed My Life</h5>
+                  <p class="card-text">
+                    November 4, 2020, was a day that shifted my life forever. I
+                    share my experience living through the Tigray conflict and
+                    the struggles my family faced during those two years of
+                    siege and uncertainty.
+                  </p>
+                  <a href="Tigray.html" class="btn btn-primary">Read More</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-12">
+              <div class="card my-3" style="width: 18rem">
+                <img
+                  src="images/dream.jpg"
+                  class="card-img-top"
+                  alt="An image of a girl who believes in herself"
+                />
+                <div class="card-body">
+                  <h5 class="card-title">
+                    The People I Admire the Most – Part 1: Mimi
+                  </h5>
+                  <p class="card-text">
+                    My sister Mimi has inspired me with her determination and
+                    resilience. Despite financial struggles and difficult
+                    circumstances, she achieved academic excellence and never
+                    gave up on her dreams.
+                  </p>
+                  <a href="mySis.html" class="btn btn-primary">Read More</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-12">
+              <div class="card my-3" style="width: 18rem">
+                <img
+                  src="images/advice.jpg"
+                  class="card-img-top"
+                  alt="An image of a girl thinking"
+                />
+                <div class="card-body">
+                  <h5 class="card-title">Asking for Advice</h5>
+                  <p class="card-text">
+                    I faced a dilemma when a teacher seemed to favor certain
+                    students. I didn’t know whether to speak up or stay silent,
+                    and this post explores the challenge of doing what’s fair
+                    while being compassionate.
+                  </p>
+                  <a href="advice.html" class="btn btn-primary">Read More</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-12">
+              <div class="card my-3" style="width: 18rem">
+                <img
+                  src="images/book.jpg"
+                  class="card-img-top"
+                  alt="Image of the book"
+                />
+                <div class="card-body">
+                  <h5 class="card-title">
+                    Lesson Learned from the Book I’m Currently Reading
+                  </h5>
+                  <p class="card-text">
+                    Reading The Rules of People by Richard Templar taught me a
+                    powerful lesson: people believe what they want to believe. I
+                    share how this changed my perspective on arguments, facts,
+                    and personal experiences.
+                  </p>
+                  <a href="lesson.html" class="btn btn-primary">Read More</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Sidebar: search, categories, latest comments -->
+        <div class="col-4">
+          <div class="sticky-top" style="top: 20px">
+            <!-- Search bar -->
+            <div class="mb-4">
+              <div class="input-group">
+                <input
+                  type="text"
+                  class="form-control"
+                  placeholder="Search blog posts..."
+                  id="searchInput"
+                />
+                <button type="button" class="btn btn-primary">Search</button>
+              </div>
+            </div>
+
+            <ul class="list-group my-5">
+              <h5>Categories</h5>
+              <li class="list-group-item"><a href="Tigray.html">The Day That Changed My Life</a></li>
+              <li class="list-group-item"><a href="mySis.html">The People I Admire the Most – Part 1: Mimi</a></li>
+              <li class="list-group-item"><a href="advice.html">Asking for Advice</a></li>
+              <li class="list-group-item"><a href="lesson.html">Lesson Learned from the Book I’m Currently Reading</a></li>
+            </ul>
+
+            <ul class="list-group my-5">
+              <h5>Latest Comments</h5>
+              <li class="list-group-item">
+                "It’s heartbreaking to read this. Sending you support and care
+                🤗" – Sam
+              </li>
+              <li class="list-group-item">
+                "What you wrote about your sister is so inspiring." – Moses
+              </li>
+              <li class="list-group-item">
+                "This advice really helped me." – KeKe
+              </li>
+              <li class="list-group-item">
+                "I loved your take on the book." – Yacob
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="container-fluid bg-dark my-5 py-3">
+      <div class="row">
+        <div class="col-12">&copy;Rahwa 2025</div>
+      </div>
+    </div>
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>
